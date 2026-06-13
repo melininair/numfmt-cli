@@ -1,0 +1,19 @@
+{
+  "name": "numfmt-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "numfmt": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "check": "node --experimental-strip-types --check src/numfmt.ts && node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "melininair",
+  "license": "MIT"
+}
